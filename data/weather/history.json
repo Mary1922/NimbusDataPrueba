@@ -3357,6 +3357,19 @@
                 "wind_direction": 160.0,
                 "wind_speed_avg": 2.3,
                 "last_update": "2026-11-29T18:32:53.879388"
+            },
+            "2026-11-30": {
+                "date": "2026-11-30T23:00:00UTC",
+                "station_id": "3129",
+                "name": "MADRID/BARAJAS",
+                "temp_avg": 3.5,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 100.0,
+                "precipitation": 0.0,
+                "wind_direction": 360.0,
+                "wind_speed_avg": 1.1,
+                "last_update": "2026-11-30T23:32:39.785826"
             }
         }
     },
@@ -15611,6 +15624,19 @@
                 "wind_direction": 191.0,
                 "wind_speed_avg": 1.1,
                 "last_update": "2026-11-29T18:32:57.140317"
+            },
+            "2026-11-30": {
+                "date": "2026-11-30T23:00:00UTC",
+                "station_id": "3195",
+                "name": "MADRID RETIRO",
+                "temp_avg": 7.1,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 94.0,
+                "precipitation": 0.0,
+                "wind_direction": 44.0,
+                "wind_speed_avg": 1.8,
+                "last_update": "2026-11-30T23:32:55.236766"
             }
         }
     },
