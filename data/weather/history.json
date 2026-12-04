@@ -7095,6 +7095,19 @@
                 "wind_direction": 345.0,
                 "wind_speed_avg": 0.4,
                 "last_update": "2026-12-03T15:39:05.807498"
+            },
+            "2026-12-04": {
+                "date": "2026-12-04T17:00:00UTC",
+                "station_id": "3126Y",
+                "name": "EL GOLOSO (AUTOMÁTICA)",
+                "temp_avg": 6.9,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 85.0,
+                "precipitation": 0.0,
+                "wind_direction": 354.0,
+                "wind_speed_avg": 0.0,
+                "last_update": "2026-12-04T17:44:57.408340"
             }
         }
     },
@@ -11678,6 +11691,19 @@
                 "wind_direction": 27.0,
                 "wind_speed_avg": 0.0,
                 "last_update": "2026-12-03T15:39:13.582208"
+            },
+            "2026-12-04": {
+                "date": "2026-12-04T17:00:00UTC",
+                "station_id": "3194U",
+                "name": "MADRID  C. UNIVERSITARIA",
+                "temp_avg": 9.0,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 89.0,
+                "precipitation": 0.0,
+                "wind_direction": 12.0,
+                "wind_speed_avg": 1.4,
+                "last_update": "2026-12-04T17:45:00.067227"
             }
         }
     },
@@ -15756,17 +15782,17 @@
                 "last_update": "2026-12-01T14:41:25.272522"
             },
             "2026-12-04": {
-                "date": "2026-12-04T08:00:00UTC",
+                "date": "2026-12-04T17:00:00UTC",
                 "station_id": "3195",
                 "name": "MADRID RETIRO",
-                "temp_avg": 6.9,
+                "temp_avg": 9.4,
                 "temp_min": null,
                 "temp_max": null,
-                "humidity_avg": 91.0,
+                "humidity_avg": 84.0,
                 "precipitation": 0.0,
-                "wind_direction": 36.0,
-                "wind_speed_avg": 2.8,
-                "last_update": "2026-12-04T08:52:57.247672"
+                "wind_direction": 58.0,
+                "wind_speed_avg": 0.8,
+                "last_update": "2026-12-04T17:45:01.694063"
             }
         }
     },
