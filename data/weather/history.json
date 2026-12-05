@@ -15806,6 +15806,19 @@
                 "wind_direction": 58.0,
                 "wind_speed_avg": 0.8,
                 "last_update": "2026-12-04T17:45:01.694063"
+            },
+            "2026-12-05": {
+                "date": "2026-12-05T08:00:00UTC",
+                "station_id": "3195",
+                "name": "MADRID RETIRO",
+                "temp_avg": 2.7,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 94.0,
+                "precipitation": 0.0,
+                "wind_direction": 207.0,
+                "wind_speed_avg": 0.7,
+                "last_update": "2026-12-05T08:50:05.683322"
             }
         }
     },
