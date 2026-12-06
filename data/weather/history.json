@@ -7134,6 +7134,19 @@
                 "wind_direction": 269.0,
                 "wind_speed_avg": 0.7,
                 "last_update": "2026-12-05T17:46:57.561397"
+            },
+            "2026-12-06": {
+                "date": "2026-12-06T05:00:00UTC",
+                "station_id": "3126Y",
+                "name": "EL GOLOSO (AUTOMÁTICA)",
+                "temp_avg": -0.3,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 99.0,
+                "precipitation": 0.0,
+                "wind_direction": 73.0,
+                "wind_speed_avg": 0.6,
+                "last_update": "2026-12-06T06:09:05.798127"
             }
         }
     },
@@ -11743,6 +11756,19 @@
                 "wind_direction": 164.0,
                 "wind_speed_avg": 0.4,
                 "last_update": "2026-12-05T17:47:05.174076"
+            },
+            "2026-12-06": {
+                "date": "2026-12-06T05:00:00UTC",
+                "station_id": "3194U",
+                "name": "MADRID  C. UNIVERSITARIA",
+                "temp_avg": 2.1,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 99.0,
+                "precipitation": 0.0,
+                "wind_direction": 38.0,
+                "wind_speed_avg": 2.1,
+                "last_update": "2026-12-06T06:09:13.633468"
             }
         }
     },
