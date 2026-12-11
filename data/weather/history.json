@@ -7212,6 +7212,19 @@
                 "wind_direction": 210.0,
                 "wind_speed_avg": 0.9,
                 "last_update": "2026-12-08T16:17:03.874859"
+            },
+            "2026-12-11": {
+                "date": "2026-12-11T09:00:00UTC",
+                "station_id": "3126Y",
+                "name": "EL GOLOSO (AUTOMÁTICA)",
+                "temp_avg": 2.6,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 90.0,
+                "precipitation": 0.0,
+                "wind_direction": 33.0,
+                "wind_speed_avg": 0.5,
+                "last_update": "2026-12-11T11:41:05.187480"
             }
         }
     },
@@ -11886,6 +11899,19 @@
                 "wind_direction": 192.0,
                 "wind_speed_avg": 0.0,
                 "last_update": "2026-12-10T22:01:57.382107"
+            },
+            "2026-12-11": {
+                "date": "2026-12-11T11:00:00UTC",
+                "station_id": "3194U",
+                "name": "MADRID  C. UNIVERSITARIA",
+                "temp_avg": 9.1,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 67.0,
+                "precipitation": 0.0,
+                "wind_direction": 288.0,
+                "wind_speed_avg": 0.8,
+                "last_update": "2026-12-11T11:41:07.058105"
             }
         }
     },
@@ -16027,6 +16053,19 @@
                 "wind_direction": 215.0,
                 "wind_speed_avg": 0.7,
                 "last_update": "2026-12-10T22:01:58.145025"
+            },
+            "2026-12-11": {
+                "date": "2026-12-11T11:00:00UTC",
+                "station_id": "3195",
+                "name": "MADRID RETIRO",
+                "temp_avg": 7.0,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 73.0,
+                "precipitation": 0.0,
+                "wind_direction": 229.0,
+                "wind_speed_avg": 1.2,
+                "last_update": "2026-12-11T11:41:08.204739"
             }
         }
     },
