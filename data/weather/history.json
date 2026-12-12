@@ -3448,6 +3448,19 @@
                 "wind_direction": 120.0,
                 "wind_speed_avg": 1.6,
                 "last_update": "2026-12-10T22:01:56.453137"
+            },
+            "2026-12-12": {
+                "date": "2026-12-12T20:00:00UTC",
+                "station_id": "3129",
+                "name": "MADRID/BARAJAS",
+                "temp_avg": 5.6,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 88.0,
+                "precipitation": 0.0,
+                "wind_direction": 340.0,
+                "wind_speed_avg": 1.2,
+                "last_update": "2026-12-12T20:57:19.119337"
             }
         }
     },
@@ -7227,17 +7240,17 @@
                 "last_update": "2026-12-11T11:41:05.187480"
             },
             "2026-12-12": {
-                "date": "2026-12-12T01:00:00UTC",
+                "date": "2026-12-12T17:00:00UTC",
                 "station_id": "3126Y",
                 "name": "EL GOLOSO (AUTOMÁTICA)",
-                "temp_avg": 5.0,
+                "temp_avg": 8.6,
                 "temp_min": null,
                 "temp_max": null,
-                "humidity_avg": 81.0,
+                "humidity_avg": 69.0,
                 "precipitation": 0.0,
-                "wind_direction": 319.0,
-                "wind_speed_avg": 1.9,
-                "last_update": "2026-12-12T05:16:25.211947"
+                "wind_direction": 274.0,
+                "wind_speed_avg": 0.0,
+                "last_update": "2026-12-12T20:57:17.392702"
             }
         }
     },
@@ -16094,17 +16107,17 @@
                 "last_update": "2026-12-11T11:41:08.204739"
             },
             "2026-12-12": {
-                "date": "2026-12-12T04:00:00UTC",
+                "date": "2026-12-12T20:00:00UTC",
                 "station_id": "3195",
                 "name": "MADRID RETIRO",
-                "temp_avg": 4.3,
+                "temp_avg": 7.9,
                 "temp_min": null,
                 "temp_max": null,
-                "humidity_avg": 89.0,
+                "humidity_avg": 83.0,
                 "precipitation": 0.0,
-                "wind_direction": 115.0,
-                "wind_speed_avg": 1.0,
-                "last_update": "2026-12-12T05:16:27.346626"
+                "wind_direction": 279.0,
+                "wind_speed_avg": 1.6,
+                "last_update": "2026-12-12T20:57:21.421547"
             }
         }
     },
