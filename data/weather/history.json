@@ -3565,6 +3565,19 @@
                 "wind_direction": 280.0,
                 "wind_speed_avg": 7.5,
                 "last_update": "2026-12-20T23:07:08.498193"
+            },
+            "2026-12-21": {
+                "date": "2026-12-21T01:00:00UTC",
+                "station_id": "3129",
+                "name": "MADRID/BARAJAS",
+                "temp_avg": 5.7,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 67.0,
+                "precipitation": 0.0,
+                "wind_direction": 120.0,
+                "wind_speed_avg": 1.0,
+                "last_update": "2026-12-21T02:28:22.478238"
             }
         }
     },
@@ -7459,6 +7472,19 @@
                 "wind_direction": 265.0,
                 "wind_speed_avg": 2.9,
                 "last_update": "2026-12-20T23:07:07.492551"
+            },
+            "2026-12-21": {
+                "date": "2026-12-21T01:00:00UTC",
+                "station_id": "3126Y",
+                "name": "EL GOLOSO (AUTOMÁTICA)",
+                "temp_avg": 4.3,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 72.0,
+                "precipitation": 0.0,
+                "wind_direction": 262.0,
+                "wind_speed_avg": 0.9,
+                "last_update": "2026-12-21T02:28:21.403297"
             }
         }
     },
@@ -12250,6 +12276,19 @@
                 "wind_direction": 266.0,
                 "wind_speed_avg": 5.2,
                 "last_update": "2026-12-20T23:07:09.480022"
+            },
+            "2026-12-21": {
+                "date": "2026-12-21T01:00:00UTC",
+                "station_id": "3194U",
+                "name": "MADRID  C. UNIVERSITARIA",
+                "temp_avg": 6.1,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 66.0,
+                "precipitation": 0.0,
+                "wind_direction": 264.0,
+                "wind_speed_avg": 4.4,
+                "last_update": "2026-12-21T02:28:23.298033"
             }
         }
     },
@@ -16521,6 +16560,19 @@
                 "wind_direction": 307.0,
                 "wind_speed_avg": 3.1,
                 "last_update": "2026-12-20T15:36:12.787411"
+            },
+            "2026-12-21": {
+                "date": "2026-12-21T01:00:00UTC",
+                "station_id": "3195",
+                "name": "MADRID RETIRO",
+                "temp_avg": 6.4,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 67.0,
+                "precipitation": 0.0,
+                "wind_direction": 269.0,
+                "wind_speed_avg": 2.4,
+                "last_update": "2026-12-21T02:28:24.362918"
             }
         }
     },
