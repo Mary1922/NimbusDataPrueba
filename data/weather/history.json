@@ -3578,6 +3578,19 @@
                 "wind_direction": 230.0,
                 "wind_speed_avg": 4.8,
                 "last_update": "2026-12-21T19:41:07.662852"
+            },
+            "2026-12-22": {
+                "date": "2026-12-22T01:00:00UTC",
+                "station_id": "3129",
+                "name": "MADRID/BARAJAS",
+                "temp_avg": 7.1,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 93.0,
+                "precipitation": 0.0,
+                "wind_direction": 190.0,
+                "wind_speed_avg": 3.1,
+                "last_update": "2026-12-22T01:58:19.885501"
             }
         }
     },
@@ -7485,6 +7498,19 @@
                 "wind_direction": 265.0,
                 "wind_speed_avg": 1.2,
                 "last_update": "2026-12-21T19:41:06.503791"
+            },
+            "2026-12-22": {
+                "date": "2026-12-22T01:00:00UTC",
+                "station_id": "3126Y",
+                "name": "EL GOLOSO (AUTOMÁTICA)",
+                "temp_avg": 5.9,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 94.0,
+                "precipitation": 0.0,
+                "wind_direction": 266.0,
+                "wind_speed_avg": 1.6,
+                "last_update": "2026-12-22T01:58:18.777043"
             }
         }
     },
@@ -16573,6 +16599,19 @@
                 "wind_direction": 272.0,
                 "wind_speed_avg": 2.5,
                 "last_update": "2026-12-21T09:30:51.758353"
+            },
+            "2026-12-22": {
+                "date": "2026-12-22T01:00:00UTC",
+                "station_id": "3195",
+                "name": "MADRID RETIRO",
+                "temp_avg": 7.2,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 93.0,
+                "precipitation": 0.0,
+                "wind_direction": 242.0,
+                "wind_speed_avg": 4.7,
+                "last_update": "2026-12-22T01:58:21.941128"
             }
         }
     },
