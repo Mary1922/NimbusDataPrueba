@@ -3604,6 +3604,19 @@
                 "wind_direction": 60.0,
                 "wind_speed_avg": 1.7,
                 "last_update": "2026-12-23T21:26:51.512299"
+            },
+            "2026-12-24": {
+                "date": "2026-12-24T01:00:00UTC",
+                "station_id": "3129",
+                "name": "MADRID/BARAJAS",
+                "temp_avg": 1.8,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 99.0,
+                "precipitation": 0.0,
+                "wind_direction": 320.0,
+                "wind_speed_avg": 0.8,
+                "last_update": "2026-12-24T01:43:59.162836"
             }
         }
     },
@@ -7537,6 +7550,19 @@
                 "wind_direction": 133.0,
                 "wind_speed_avg": 1.8,
                 "last_update": "2026-12-23T16:19:53.925565"
+            },
+            "2026-12-24": {
+                "date": "2026-12-24T01:00:00UTC",
+                "station_id": "3126Y",
+                "name": "EL GOLOSO (AUTOMÁTICA)",
+                "temp_avg": 0.9,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 92.0,
+                "precipitation": 0.0,
+                "wind_direction": 107.0,
+                "wind_speed_avg": 0.7,
+                "last_update": "2026-12-24T01:43:57.606430"
             }
         }
     },
@@ -16677,6 +16703,19 @@
                 "wind_direction": 0.0,
                 "wind_speed_avg": 0.0,
                 "last_update": "2026-12-23T21:26:53.560353"
+            },
+            "2026-12-24": {
+                "date": "2026-12-24T01:00:00UTC",
+                "station_id": "3195",
+                "name": "MADRID RETIRO",
+                "temp_avg": 6.0,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 87.0,
+                "precipitation": 0.0,
+                "wind_direction": 61.0,
+                "wind_speed_avg": 1.8,
+                "last_update": "2026-12-24T01:44:01.364158"
             }
         }
     },
