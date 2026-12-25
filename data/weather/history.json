@@ -3619,17 +3619,17 @@
                 "last_update": "2026-12-24T21:03:48.019490"
             },
             "2026-12-25": {
-                "date": "2026-12-25T01:00:00UTC",
+                "date": "2026-12-25T15:00:00UTC",
                 "station_id": "3129",
                 "name": "MADRID/BARAJAS",
-                "temp_avg": 1.2,
+                "temp_avg": 15.0,
                 "temp_min": null,
                 "temp_max": null,
-                "humidity_avg": 97.0,
+                "humidity_avg": 51.0,
                 "precipitation": 0.0,
-                "wind_direction": 310.0,
-                "wind_speed_avg": 1.9,
-                "last_update": "2026-12-25T01:32:59.596024"
+                "wind_direction": 190.0,
+                "wind_speed_avg": 1.1,
+                "last_update": "2026-12-25T16:16:59.641562"
             }
         }
     },
@@ -7578,17 +7578,17 @@
                 "last_update": "2026-12-24T21:03:46.721180"
             },
             "2026-12-25": {
-                "date": "2026-12-25T05:00:00UTC",
+                "date": "2026-12-25T13:00:00UTC",
                 "station_id": "3126Y",
                 "name": "EL GOLOSO (AUTOMÁTICA)",
-                "temp_avg": -1.0,
+                "temp_avg": 13.9,
                 "temp_min": null,
                 "temp_max": null,
-                "humidity_avg": 92.0,
+                "humidity_avg": 42.0,
                 "precipitation": 0.0,
-                "wind_direction": 97.0,
-                "wind_speed_avg": 0.2,
-                "last_update": "2026-12-25T08:39:40.351669"
+                "wind_direction": 127.0,
+                "wind_speed_avg": 0.9,
+                "last_update": "2026-12-25T16:16:58.841602"
             }
         }
     },
