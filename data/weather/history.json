@@ -7578,17 +7578,17 @@
                 "last_update": "2026-12-24T21:03:46.721180"
             },
             "2026-12-25": {
-                "date": "2026-12-25T01:00:00UTC",
+                "date": "2026-12-25T05:00:00UTC",
                 "station_id": "3126Y",
                 "name": "EL GOLOSO (AUTOMÁTICA)",
-                "temp_avg": 1.3,
+                "temp_avg": -1.0,
                 "temp_min": null,
                 "temp_max": null,
-                "humidity_avg": 89.0,
+                "humidity_avg": 92.0,
                 "precipitation": 0.0,
-                "wind_direction": 118.0,
-                "wind_speed_avg": 0.6,
-                "last_update": "2026-12-25T01:32:58.483940"
+                "wind_direction": 97.0,
+                "wind_speed_avg": 0.2,
+                "last_update": "2026-12-25T08:39:40.351669"
             }
         }
     },
@@ -12432,6 +12432,19 @@
                 "wind_direction": 79.0,
                 "wind_speed_avg": 0.0,
                 "last_update": "2026-12-24T21:03:49.083390"
+            },
+            "2026-12-25": {
+                "date": "2026-12-25T08:00:00UTC",
+                "station_id": "3194U",
+                "name": "MADRID  C. UNIVERSITARIA",
+                "temp_avg": -0.9,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 99.0,
+                "precipitation": 0.0,
+                "wind_direction": 0.0,
+                "wind_speed_avg": 0.3,
+                "last_update": "2026-12-25T08:39:42.033997"
             }
         }
     },
@@ -16757,17 +16770,17 @@
                 "last_update": "2026-12-24T21:03:50.417144"
             },
             "2026-12-25": {
-                "date": "2026-12-25T01:00:00UTC",
+                "date": "2026-12-25T08:00:00UTC",
                 "station_id": "3195",
                 "name": "MADRID RETIRO",
-                "temp_avg": 5.7,
+                "temp_avg": 3.3,
                 "temp_min": null,
                 "temp_max": null,
-                "humidity_avg": 81.0,
+                "humidity_avg": 78.0,
                 "precipitation": 0.0,
-                "wind_direction": 30.0,
-                "wind_speed_avg": 1.5,
-                "last_update": "2026-12-25T01:33:01.725014"
+                "wind_direction": 25.0,
+                "wind_speed_avg": 1.1,
+                "last_update": "2026-12-25T08:39:43.071707"
             }
         }
     },
