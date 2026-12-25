@@ -3617,6 +3617,19 @@
                 "wind_direction": 350.0,
                 "wind_speed_avg": 1.3,
                 "last_update": "2026-12-24T21:03:48.019490"
+            },
+            "2026-12-25": {
+                "date": "2026-12-25T01:00:00UTC",
+                "station_id": "3129",
+                "name": "MADRID/BARAJAS",
+                "temp_avg": 1.2,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 97.0,
+                "precipitation": 0.0,
+                "wind_direction": 310.0,
+                "wind_speed_avg": 1.9,
+                "last_update": "2026-12-25T01:32:59.596024"
             }
         }
     },
@@ -7563,6 +7576,19 @@
                 "wind_direction": 267.0,
                 "wind_speed_avg": 0.1,
                 "last_update": "2026-12-24T21:03:46.721180"
+            },
+            "2026-12-25": {
+                "date": "2026-12-25T01:00:00UTC",
+                "station_id": "3126Y",
+                "name": "EL GOLOSO (AUTOMÁTICA)",
+                "temp_avg": 1.3,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 89.0,
+                "precipitation": 0.0,
+                "wind_direction": 118.0,
+                "wind_speed_avg": 0.6,
+                "last_update": "2026-12-25T01:32:58.483940"
             }
         }
     },
@@ -16729,6 +16755,19 @@
                 "wind_direction": 41.0,
                 "wind_speed_avg": 0.5,
                 "last_update": "2026-12-24T21:03:50.417144"
+            },
+            "2026-12-25": {
+                "date": "2026-12-25T01:00:00UTC",
+                "station_id": "3195",
+                "name": "MADRID RETIRO",
+                "temp_avg": 5.7,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 81.0,
+                "precipitation": 0.0,
+                "wind_direction": 30.0,
+                "wind_speed_avg": 1.5,
+                "last_update": "2026-12-25T01:33:01.725014"
             }
         }
     },
