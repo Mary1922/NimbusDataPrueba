@@ -3632,17 +3632,17 @@
                 "last_update": "2026-12-25T21:26:51.894194"
             },
             "2026-12-26": {
-                "date": "2026-12-26T14:00:00UTC",
+                "date": "2026-12-26T19:00:00UTC",
                 "station_id": "3129",
                 "name": "MADRID/BARAJAS",
-                "temp_avg": 15.4,
+                "temp_avg": 6.4,
                 "temp_min": null,
                 "temp_max": null,
-                "humidity_avg": 39.0,
+                "humidity_avg": 77.0,
                 "precipitation": 0.0,
-                "wind_direction": 200.0,
+                "wind_direction": 10.0,
                 "wind_speed_avg": 0.8,
-                "last_update": "2026-12-26T15:04:39.616208"
+                "last_update": "2026-12-26T19:33:39.939205"
             }
         }
     },
@@ -7604,17 +7604,17 @@
                 "last_update": "2026-12-25T16:16:58.841602"
             },
             "2026-12-26": {
-                "date": "2026-12-26T13:00:00UTC",
+                "date": "2026-12-26T17:00:00UTC",
                 "station_id": "3126Y",
                 "name": "EL GOLOSO (AUTOMÁTICA)",
-                "temp_avg": 15.8,
+                "temp_avg": 9.7,
                 "temp_min": null,
                 "temp_max": null,
-                "humidity_avg": 47.0,
+                "humidity_avg": 60.0,
                 "precipitation": 0.0,
-                "wind_direction": 263.0,
-                "wind_speed_avg": 0.9,
-                "last_update": "2026-12-26T15:04:38.764614"
+                "wind_direction": 278.0,
+                "wind_speed_avg": 0.0,
+                "last_update": "2026-12-26T19:33:38.617246"
             }
         }
     },
@@ -16822,17 +16822,17 @@
                 "last_update": "2026-12-25T21:26:54.013674"
             },
             "2026-12-26": {
-                "date": "2026-12-26T07:00:00UTC",
+                "date": "2026-12-26T19:00:00UTC",
                 "station_id": "3195",
                 "name": "MADRID RETIRO",
-                "temp_avg": 3.4,
+                "temp_avg": 9.2,
                 "temp_min": null,
                 "temp_max": null,
-                "humidity_avg": 84.0,
+                "humidity_avg": 65.0,
                 "precipitation": 0.0,
-                "wind_direction": 26.0,
-                "wind_speed_avg": 1.0,
-                "last_update": "2026-12-26T08:14:59.300440"
+                "wind_direction": 0.0,
+                "wind_speed_avg": 0.0,
+                "last_update": "2026-12-26T19:33:41.841446"
             }
         }
     },
