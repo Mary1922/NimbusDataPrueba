@@ -12523,6 +12523,19 @@
                 "wind_direction": 31.0,
                 "wind_speed_avg": 1.9,
                 "last_update": "2026-12-27T21:15:47.927224"
+            },
+            "2026-12-28": {
+                "date": "2026-12-28T00:00:00UTC",
+                "station_id": "3194U",
+                "name": "MADRID  C. UNIVERSITARIA",
+                "temp_avg": 9.7,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 67.0,
+                "precipitation": 0.0,
+                "wind_direction": 30.0,
+                "wind_speed_avg": 3.6,
+                "last_update": "2026-12-28T01:29:02.014820"
             }
         }
     },
@@ -16885,6 +16898,19 @@
                 "wind_direction": 83.0,
                 "wind_speed_avg": 1.8,
                 "last_update": "2026-12-27T21:15:49.659231"
+            },
+            "2026-12-28": {
+                "date": "2026-12-28T00:00:00UTC",
+                "station_id": "3195",
+                "name": "MADRID RETIRO",
+                "temp_avg": 9.3,
+                "temp_min": null,
+                "temp_max": null,
+                "humidity_avg": 70.0,
+                "precipitation": 0.0,
+                "wind_direction": 8.0,
+                "wind_speed_avg": 4.1,
+                "last_update": "2026-12-28T01:29:02.843883"
             }
         }
     },
